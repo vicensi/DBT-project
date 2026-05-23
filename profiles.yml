@@ -7,4 +7,4 @@ example:
       project: "{{ env_var('DBT_PROJECT') }}"
       dataset: "{{ env_var('DBT_DBNAME') }}"
       threads: 4
-      keyfile: "{{ env_var('DBT_KEYFILE') }}"
+      keyfile: "{{ env_var('DBT_KEYFILE') }}" 
